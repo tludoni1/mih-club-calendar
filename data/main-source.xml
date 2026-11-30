@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-11-29T21:00:36.207Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1106">
+<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-11-30T19:38:15.968Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1106">
   <events>
     <event>
       <id>747253</id>
@@ -47751,14 +47751,14 @@ Pikett: Ennio Kappeler </field>
       <type>Saison</type>
       <type_id>G3</type_id>
 
-      <opponent>EHC Schwarzenburg Köniz</opponent>
+      <opponent>EHC Schwarzenburg Köniz (2-3)</opponent>
 
       <date>2026-11-29</date>
       <weekday>Su</weekday>
       <time_start>17:30</time_start>
-      <time_end>19:30</time_end>
+      <time_end>19:24</time_end>
       <datetime_start>2026-11-29T17:30:00+02:00</datetime_start>
-      <datetime_end>2026-11-29T19:30:00+02:00</datetime_end>
+      <datetime_end>2026-11-29T19:24:00+02:00</datetime_end>
 
       <place>Kunsteisbahn Schwarzwasserbrücke, 3148 Schwarzenburg</place>
       <location_id></location_id>
@@ -47780,16 +47780,16 @@ Pikett: Ennio Kappeler </field>
       <field name="date">2026-11-29</field>
       <field name="weekday">Su</field>
       <field name="start">2026-11-29 17:30:00</field>
-      <field name="end">2026-11-29 19:30:00</field>
+      <field name="end">2026-11-29 19:24:05</field>
       <field name="time_start">17:30:00</field>
-      <field name="time_end">19:30:00</field>
-      <field name="opponent">EHC Schwarzenburg Köniz</field>
+      <field name="time_end">19:24:05</field>
+      <field name="opponent">EHC Schwarzenburg Köniz (2-3)</field>
       <field name="type_type">G3</field>
       <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;173414&quot;,&quot;id_group&quot;:&quot;10329&quot;,&quot;notes&quot;:&quot;Private Anreise nach Schwarzenburg &quot;,&quot;agegroup&quot;:&quot;U18-U21&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Kunsteisbahn Schwarzwasserbrücke, 3148 Schwarzenburg&quot;,&quot;date&quot;:&quot;2026-11-29&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2026-11-29 17:30:00&quot;,&quot;end&quot;:&quot;2026-11-29 19:30:00&quot;,&quot;time_start&quot;:&quot;17:30:00&quot;,&quot;time_end&quot;:&quot;19:30:00&quot;,&quot;opponent&quot;:&quot;EHC Schwarzenburg Köniz&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;173414&quot;,&quot;id_group&quot;:&quot;10329&quot;,&quot;notes&quot;:&quot;Private Anreise nach Schwarzenburg &quot;,&quot;agegroup&quot;:&quot;U18-U21&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Kunsteisbahn Schwarzwasserbrücke, 3148 Schwarzenburg&quot;,&quot;date&quot;:&quot;2026-11-29&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2026-11-29 17:30:00&quot;,&quot;end&quot;:&quot;2026-11-29 19:24:05&quot;,&quot;time_start&quot;:&quot;17:30:00&quot;,&quot;time_end&quot;:&quot;19:24:05&quot;,&quot;opponent&quot;:&quot;EHC Schwarzenburg Köniz (2-3)&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -47817,14 +47817,14 @@ Pikett: Ennio Kappeler </field>
       <type>Saison</type>
       <type_id>G3</type_id>
 
-      <opponent>HCB Chiasso</opponent>
+      <opponent>HCB Chiasso (5-6)</opponent>
 
       <date>2026-11-29</date>
       <weekday>Su</weekday>
       <time_start>17:30</time_start>
-      <time_end>19:30</time_end>
+      <time_end>19:48</time_end>
       <datetime_start>2026-11-29T17:30:00+02:00</datetime_start>
-      <datetime_end>2026-11-29T19:30:00+02:00</datetime_end>
+      <datetime_end>2026-11-29T19:48:00+02:00</datetime_end>
 
       <place>Stadio del ghiaccio Chiasso, 6830 Chiasso TI</place>
       <location_id></location_id>
@@ -47848,16 +47848,16 @@ Wir benötigen aber für 3 Spieler </field>
       <field name="date">2026-11-29</field>
       <field name="weekday">Su</field>
       <field name="start">2026-11-29 17:30:00</field>
-      <field name="end">2026-11-29 19:30:00</field>
+      <field name="end">2026-11-29 19:48:10</field>
       <field name="time_start">17:30:00</field>
-      <field name="time_end">19:30:00</field>
-      <field name="opponent">HCB Chiasso</field>
+      <field name="time_end">19:48:10</field>
+      <field name="opponent">HCB Chiasso (5-6)</field>
       <field name="type_type">G3</field>
       <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;173436&quot;,&quot;id_group&quot;:&quot;10328&quot;,&quot;notes&quot;:&quot;Wir gehen mit dem Büsli.\r\nWir benötigen aber für 3 Spieler &quot;,&quot;agegroup&quot;:&quot;U18-U21&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Stadio del ghiaccio Chiasso, 6830 Chiasso TI&quot;,&quot;date&quot;:&quot;2026-11-29&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2026-11-29 17:30:00&quot;,&quot;end&quot;:&quot;2026-11-29 19:30:00&quot;,&quot;time_start&quot;:&quot;17:30:00&quot;,&quot;time_end&quot;:&quot;19:30:00&quot;,&quot;opponent&quot;:&quot;HCB Chiasso&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;173436&quot;,&quot;id_group&quot;:&quot;10328&quot;,&quot;notes&quot;:&quot;Wir gehen mit dem Büsli.\r\nWir benötigen aber für 3 Spieler &quot;,&quot;agegroup&quot;:&quot;U18-U21&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Stadio del ghiaccio Chiasso, 6830 Chiasso TI&quot;,&quot;date&quot;:&quot;2026-11-29&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2026-11-29 17:30:00&quot;,&quot;end&quot;:&quot;2026-11-29 19:48:10&quot;,&quot;time_start&quot;:&quot;17:30:00&quot;,&quot;time_end&quot;:&quot;19:48:10&quot;,&quot;opponent&quot;:&quot;HCB Chiasso (5-6)&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -48755,7 +48755,7 @@ Wir benötigen aber für 3 Spieler </field>
       <place>Regionales Eiszentrum AG, 6005 Luzern LU</place>
       <location_id></location_id>
 
-      <notes></notes>
+      <notes>Anreise privat</notes>
       <description></description>
 
       <url></url>
@@ -48763,7 +48763,7 @@ Wir benötigen aber für 3 Spieler </field>
       <source_fields>
       <field name="id_event">173457</field>
       <field name="id_group">10326</field>
-      <field name="notes"> </field>
+      <field name="notes">Anreise privat </field>
       <field name="agegroup">U14-U16</field>
       <field name="type">Saison</field>
       <field name="event">Spiel (auswärts)</field>
@@ -48781,7 +48781,7 @@ Wir benötigen aber für 3 Spieler </field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;173457&quot;,&quot;id_group&quot;:&quot;10326&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U14-U16&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Regionales Eiszentrum AG, 6005 Luzern LU&quot;,&quot;date&quot;:&quot;2026-12-02&quot;,&quot;weekday&quot;:&quot;We&quot;,&quot;start&quot;:&quot;2026-12-02 18:15:00&quot;,&quot;end&quot;:&quot;2026-12-02 20:15:00&quot;,&quot;time_start&quot;:&quot;18:15:00&quot;,&quot;time_end&quot;:&quot;20:15:00&quot;,&quot;opponent&quot;:&quot;HC Luzern&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;173457&quot;,&quot;id_group&quot;:&quot;10326&quot;,&quot;notes&quot;:&quot;Anreise privat &quot;,&quot;agegroup&quot;:&quot;U14-U16&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Regionales Eiszentrum AG, 6005 Luzern LU&quot;,&quot;date&quot;:&quot;2026-12-02&quot;,&quot;weekday&quot;:&quot;We&quot;,&quot;start&quot;:&quot;2026-12-02 18:15:00&quot;,&quot;end&quot;:&quot;2026-12-02 20:15:00&quot;,&quot;time_start&quot;:&quot;18:15:00&quot;,&quot;time_end&quot;:&quot;20:15:00&quot;,&quot;opponent&quot;:&quot;HC Luzern&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
