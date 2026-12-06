@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-05T20:58:45.130Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1106">
+<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-06T15:54:12.770Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1106">
   <events>
     <event>
       <id>747253</id>
@@ -49933,14 +49933,14 @@ Betreuerin: Graus Ladina </field>
       <type>Saison</type>
       <type_id>G3</type_id>
 
-      <opponent>HC Seetal</opponent>
+      <opponent>HC Seetal (0-14)</opponent>
 
       <date>2026-12-05</date>
       <weekday>Sa</weekday>
       <time_start>17:00</time_start>
-      <time_end>19:00</time_end>
+      <time_end>19:04</time_end>
       <datetime_start>2026-12-05T17:00:00+02:00</datetime_start>
-      <datetime_end>2026-12-05T19:00:00+02:00</datetime_end>
+      <datetime_end>2026-12-05T19:04:00+02:00</datetime_end>
 
       <place>Eishalle Sursee, 6210 Sursee LU</place>
       <location_id></location_id>
@@ -49962,16 +49962,16 @@ Betreuerin: Graus Ladina </field>
       <field name="date">2026-12-05</field>
       <field name="weekday">Sa</field>
       <field name="start">2026-12-05 17:00:00</field>
-      <field name="end">2026-12-05 19:00:00</field>
+      <field name="end">2026-12-05 19:04:24</field>
       <field name="time_start">17:00:00</field>
-      <field name="time_end">19:00:00</field>
-      <field name="opponent">HC Seetal</field>
+      <field name="time_end">19:04:24</field>
+      <field name="opponent">HC Seetal (0-14)</field>
       <field name="type_type">G3</field>
       <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;170217&quot;,&quot;id_group&quot;:&quot;10781&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee, 6210 Sursee LU&quot;,&quot;date&quot;:&quot;2026-12-05&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2026-12-05 17:00:00&quot;,&quot;end&quot;:&quot;2026-12-05 19:00:00&quot;,&quot;time_start&quot;:&quot;17:00:00&quot;,&quot;time_end&quot;:&quot;19:00:00&quot;,&quot;opponent&quot;:&quot;HC Seetal&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;170217&quot;,&quot;id_group&quot;:&quot;10781&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee, 6210 Sursee LU&quot;,&quot;date&quot;:&quot;2026-12-05&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2026-12-05 17:00:00&quot;,&quot;end&quot;:&quot;2026-12-05 19:04:24&quot;,&quot;time_start&quot;:&quot;17:00:00&quot;,&quot;time_end&quot;:&quot;19:04:24&quot;,&quot;opponent&quot;:&quot;HC Seetal (0-14)&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -49999,14 +49999,14 @@ Betreuerin: Graus Ladina </field>
       <type>Saison</type>
       <type_id>G3</type_id>
 
-      <opponent>LUNOXX Hockey</opponent>
+      <opponent>LUNOXX Hockey (9-7)</opponent>
 
       <date>2026-12-05</date>
       <weekday>Sa</weekday>
       <time_start>19:45</time_start>
-      <time_end>21:45</time_end>
+      <time_end>21:54</time_end>
       <datetime_start>2026-12-05T19:45:00+02:00</datetime_start>
-      <datetime_end>2026-12-05T21:45:00+02:00</datetime_end>
+      <datetime_end>2026-12-05T21:54:00+02:00</datetime_end>
 
       <place>Sportzentrum Iceline Seetal, 6281 Hochdorf LU</place>
       <location_id></location_id>
@@ -50028,16 +50028,16 @@ Betreuerin: Graus Ladina </field>
       <field name="date">2026-12-05</field>
       <field name="weekday">Sa</field>
       <field name="start">2026-12-05 19:45:00</field>
-      <field name="end">2026-12-05 21:45:00</field>
+      <field name="end">2026-12-05 21:54:47</field>
       <field name="time_start">19:45:00</field>
-      <field name="time_end">21:45:00</field>
-      <field name="opponent">LUNOXX Hockey</field>
+      <field name="time_end">21:54:47</field>
+      <field name="opponent">LUNOXX Hockey (9-7)</field>
       <field name="type_type">G3</field>
       <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;173437&quot;,&quot;id_group&quot;:&quot;10328&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U18-U21&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Sportzentrum Iceline Seetal, 6281 Hochdorf LU&quot;,&quot;date&quot;:&quot;2026-12-05&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2026-12-05 19:45:00&quot;,&quot;end&quot;:&quot;2026-12-05 21:45:00&quot;,&quot;time_start&quot;:&quot;19:45:00&quot;,&quot;time_end&quot;:&quot;21:45:00&quot;,&quot;opponent&quot;:&quot;LUNOXX Hockey&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;173437&quot;,&quot;id_group&quot;:&quot;10328&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U18-U21&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Sportzentrum Iceline Seetal, 6281 Hochdorf LU&quot;,&quot;date&quot;:&quot;2026-12-05&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2026-12-05 19:45:00&quot;,&quot;end&quot;:&quot;2026-12-05 21:54:47&quot;,&quot;time_start&quot;:&quot;19:45:00&quot;,&quot;time_end&quot;:&quot;21:54:47&quot;,&quot;opponent&quot;:&quot;LUNOXX Hockey (9-7)&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -50065,14 +50065,14 @@ Betreuerin: Graus Ladina </field>
       <type>Saison</type>
       <type_id>G3</type_id>
 
-      <opponent>EHC Laufen</opponent>
+      <opponent>EHC Laufen (4-7)</opponent>
 
       <date>2026-12-05</date>
       <weekday>Sa</weekday>
       <time_start>20:15</time_start>
-      <time_end>22:15</time_end>
+      <time_end>22:25</time_end>
       <datetime_start>2026-12-05T20:15:00+02:00</datetime_start>
-      <datetime_end>2026-12-05T22:15:00+02:00</datetime_end>
+      <datetime_end>2026-12-05T22:25:00+02:00</datetime_end>
 
       <place>Eissport- und Freizeithalle, 4242 Laufen BL</place>
       <location_id></location_id>
@@ -50094,16 +50094,16 @@ Betreuerin: Graus Ladina </field>
       <field name="date">2026-12-05</field>
       <field name="weekday">Sa</field>
       <field name="start">2026-12-05 20:15:00</field>
-      <field name="end">2026-12-05 22:15:00</field>
+      <field name="end">2026-12-05 22:25:11</field>
       <field name="time_start">20:15:00</field>
-      <field name="time_end">22:15:00</field>
-      <field name="opponent">EHC Laufen</field>
+      <field name="time_end">22:25:11</field>
+      <field name="opponent">EHC Laufen (4-7)</field>
       <field name="type_type">G3</field>
       <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;170199&quot;,&quot;id_group&quot;:&quot;10780&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Eissport- und Freizeithalle, 4242 Laufen BL&quot;,&quot;date&quot;:&quot;2026-12-05&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2026-12-05 20:15:00&quot;,&quot;end&quot;:&quot;2026-12-05 22:15:00&quot;,&quot;time_start&quot;:&quot;20:15:00&quot;,&quot;time_end&quot;:&quot;22:15:00&quot;,&quot;opponent&quot;:&quot;EHC Laufen&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;170199&quot;,&quot;id_group&quot;:&quot;10780&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Eissport- und Freizeithalle, 4242 Laufen BL&quot;,&quot;date&quot;:&quot;2026-12-05&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2026-12-05 20:15:00&quot;,&quot;end&quot;:&quot;2026-12-05 22:25:11&quot;,&quot;time_start&quot;:&quot;20:15:00&quot;,&quot;time_end&quot;:&quot;22:25:11&quot;,&quot;opponent&quot;:&quot;EHC Laufen (4-7)&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -50131,14 +50131,14 @@ Betreuerin: Graus Ladina </field>
       <type>Saison</type>
       <type_id>G3</type_id>
 
-      <opponent>SC Lyss</opponent>
+      <opponent>SC Lyss (9-2)</opponent>
 
       <date>2026-12-06</date>
       <weekday>Su</weekday>
       <time_start>11:00</time_start>
-      <time_end>13:00</time_end>
+      <time_end>12:46</time_end>
       <datetime_start>2026-12-06T11:00:00+02:00</datetime_start>
-      <datetime_end>2026-12-06T13:00:00+02:00</datetime_end>
+      <datetime_end>2026-12-06T12:46:00+02:00</datetime_end>
 
       <place>Seelandhalle Lyss, 3250 Lyss BE</place>
       <location_id></location_id>
@@ -50160,16 +50160,16 @@ Betreuerin: Graus Ladina </field>
       <field name="date">2026-12-06</field>
       <field name="weekday">Su</field>
       <field name="start">2026-12-06 11:00:00</field>
-      <field name="end">2026-12-06 13:00:00</field>
+      <field name="end">2026-12-06 12:46:42</field>
       <field name="time_start">11:00:00</field>
-      <field name="time_end">13:00:00</field>
-      <field name="opponent">SC Lyss</field>
+      <field name="time_end">12:46:42</field>
+      <field name="opponent">SC Lyss (9-2)</field>
       <field name="type_type">G3</field>
       <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;173476&quot;,&quot;id_group&quot;:&quot;10327&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U14-U16&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Seelandhalle Lyss, 3250 Lyss BE&quot;,&quot;date&quot;:&quot;2026-12-06&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2026-12-06 11:00:00&quot;,&quot;end&quot;:&quot;2026-12-06 13:00:00&quot;,&quot;time_start&quot;:&quot;11:00:00&quot;,&quot;time_end&quot;:&quot;13:00:00&quot;,&quot;opponent&quot;:&quot;SC Lyss&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;173476&quot;,&quot;id_group&quot;:&quot;10327&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U14-U16&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Seelandhalle Lyss, 3250 Lyss BE&quot;,&quot;date&quot;:&quot;2026-12-06&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2026-12-06 11:00:00&quot;,&quot;end&quot;:&quot;2026-12-06 12:46:42&quot;,&quot;time_start&quot;:&quot;11:00:00&quot;,&quot;time_end&quot;:&quot;12:46:42&quot;,&quot;opponent&quot;:&quot;SC Lyss (9-2)&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
