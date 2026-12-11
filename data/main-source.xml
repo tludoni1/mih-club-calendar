@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-11T06:14:42.054Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1108">
+<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-11T23:50:18.834Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1109">
   <events>
     <event>
       <id>747253</id>
@@ -51927,8 +51927,7 @@ Coach: Thomas Felder </field>
       <place>Academy Arena Zug</place>
       <location_id></location_id>
 
-      <notes>1.Pikett Niels Vogel
-2. Pikett Owen Gut</notes>
+      <notes>Pikett Owen Gut</notes>
       <description></description>
 
       <url></url>
@@ -51936,8 +51935,7 @@ Coach: Thomas Felder </field>
       <source_fields>
       <field name="id_event">176505</field>
       <field name="id_group">10321</field>
-      <field name="notes">1.Pikett Niels Vogel
-2. Pikett Owen Gut </field>
+      <field name="notes">Pikett Owen Gut </field>
       <field name="agegroup">Erfassungsstufe</field>
       <field name="type">Turnier</field>
       <field name="event">Spiel (auswärts)</field>
@@ -51955,7 +51953,7 @@ Coach: Thomas Felder </field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;176505&quot;,&quot;id_group&quot;:&quot;10321&quot;,&quot;notes&quot;:&quot;1.Pikett Niels Vogel\r\n2. Pikett Owen Gut &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Academy Arena Zug&quot;,&quot;date&quot;:&quot;2026-12-12&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2026-12-12 09:30:00&quot;,&quot;end&quot;:&quot;2026-12-12 12:00:00&quot;,&quot;time_start&quot;:&quot;09:30:00&quot;,&quot;time_end&quot;:&quot;12:00:00&quot;,&quot;opponent&quot;:&quot;Luzern, Wohlen, EV Zug&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;176505&quot;,&quot;id_group&quot;:&quot;10321&quot;,&quot;notes&quot;:&quot;Pikett Owen Gut &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Academy Arena Zug&quot;,&quot;date&quot;:&quot;2026-12-12&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2026-12-12 09:30:00&quot;,&quot;end&quot;:&quot;2026-12-12 12:00:00&quot;,&quot;time_start&quot;:&quot;09:30:00&quot;,&quot;time_end&quot;:&quot;12:00:00&quot;,&quot;opponent&quot;:&quot;Luzern, Wohlen, EV Zug&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -53811,41 +53809,41 @@ Betreuung: Pascal Ammann </field>
       </raw>
     </event>
     <event>
-      <id>860200</id>
-      <uid>mih-88-18e9629ee5c0ae00240e89c0@ehc-sursee.local</uid>
+      <id>173401</id>
+      <uid>mih-88-9726dc1a3dfdd7329eaf87b7@ehc-sursee.local</uid>
 
-      <type_event>P</type_event>
-      <event>Training</event>
-      <title>Training</title>
+      <type_event>GA</type_event>
+      <event>Spiel (auswärts)</event>
+      <title>Spiel (auswärts)</title>
 
       <agegroup>Aktiv</agegroup>
       <agegroup_id>63</agegroup_id>
 
-      <team></team>
-      <team_id></team_id>
+      <team>Damen</team>
+      <team_id>10782</team_id>
 
-      <practice_group>Womens</practice_group>
-      <practice_group_id>15270</practice_group_id>
+      <practice_group></practice_group>
+      <practice_group_id></practice_group_id>
 
-      <category>Womens</category>
-      <category_id>15270</category_id>
+      <category>Damen</category>
+      <category_id>10782</category_id>
 
       <mapping_status>mapped</mapping_status>
 
-      <type>Eistraining</type>
-      <type_id>P2</type_id>
+      <type>Saison</type>
+      <type_id>G3</type_id>
 
-      <opponent></opponent>
+      <opponent>EHC Worb Ladies</opponent>
 
       <date>2026-12-17</date>
       <weekday>Th</weekday>
-      <time_start>19:15</time_start>
-      <time_end>20:15</time_end>
-      <datetime_start>2026-12-17T19:15:00+02:00</datetime_start>
-      <datetime_end>2026-12-17T20:15:00+02:00</datetime_end>
+      <time_start>20:30</time_start>
+      <time_end>22:30</time_end>
+      <datetime_start>2026-12-17T20:30:00+02:00</datetime_start>
+      <datetime_end>2026-12-17T22:30:00+02:00</datetime_end>
 
-      <place>Eishalle Sursee - Eisfeld</place>
-      <location_id>2297</location_id>
+      <place>Sportzentrum Wislepark, 3076 Worb BE</place>
+      <location_id></location_id>
 
       <notes></notes>
       <description></description>
@@ -53853,27 +53851,27 @@ Betreuung: Pascal Ammann </field>
       <url></url>
 
       <source_fields>
-      <field name="id_event">860200</field>
-      <field name="id_group">15270</field>
+      <field name="id_event">173401</field>
+      <field name="id_group">10782</field>
       <field name="notes"> </field>
-      <field name="agegroup">Aktiv (Womens)</field>
-      <field name="type">Eistraining</field>
-      <field name="event">Training</field>
-      <field name="type_event">P</field>
-      <field name="place">Eishalle Sursee - Eisfeld</field>
+      <field name="agegroup">Aktiv</field>
+      <field name="type">Saison</field>
+      <field name="event">Spiel (auswärts)</field>
+      <field name="type_event">GA</field>
+      <field name="place">Sportzentrum Wislepark, 3076 Worb BE</field>
       <field name="date">2026-12-17</field>
       <field name="weekday">Th</field>
-      <field name="start">2026-12-17 19:15:00</field>
-      <field name="end">2026-12-17 20:15:00</field>
-      <field name="time_start">19:15:00</field>
-      <field name="time_end">20:15:00</field>
-      <field name="type_type">P2</field>
-      <field name="color">#1184ea</field>
-      <field name="opponent"></field>
+      <field name="start">2026-12-17 20:30:00</field>
+      <field name="end">2026-12-17 22:30:00</field>
+      <field name="time_start">20:30:00</field>
+      <field name="time_end">22:30:00</field>
+      <field name="opponent">EHC Worb Ladies</field>
+      <field name="type_type">G3</field>
+      <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;860200&quot;,&quot;id_group&quot;:&quot;15270&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv (Womens)&quot;,&quot;type&quot;:&quot;Eistraining&quot;,&quot;event&quot;:&quot;Training&quot;,&quot;type_event&quot;:&quot;P&quot;,&quot;place&quot;:&quot;Eishalle Sursee - Eisfeld&quot;,&quot;date&quot;:&quot;2026-12-17&quot;,&quot;weekday&quot;:&quot;Th&quot;,&quot;start&quot;:&quot;2026-12-17 19:15:00&quot;,&quot;end&quot;:&quot;2026-12-17 20:15:00&quot;,&quot;time_start&quot;:&quot;19:15:00&quot;,&quot;time_end&quot;:&quot;20:15:00&quot;,&quot;type_type&quot;:&quot;P2&quot;,&quot;color&quot;:&quot;#1184ea&quot;,&quot;opponent&quot;:&quot;&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;173401&quot;,&quot;id_group&quot;:&quot;10782&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Sportzentrum Wislepark, 3076 Worb BE&quot;,&quot;date&quot;:&quot;2026-12-17&quot;,&quot;weekday&quot;:&quot;Th&quot;,&quot;start&quot;:&quot;2026-12-17 20:30:00&quot;,&quot;end&quot;:&quot;2026-12-17 22:30:00&quot;,&quot;time_start&quot;:&quot;20:30:00&quot;,&quot;time_end&quot;:&quot;22:30:00&quot;,&quot;opponent&quot;:&quot;EHC Worb Ladies&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -54273,12 +54271,12 @@ Betreuung: Pascal Ammann </field>
       </raw>
     </event>
     <event>
-      <id>173401</id>
-      <uid>mih-88-9726dc1a3dfdd7329eaf87b7@ehc-sursee.local</uid>
+      <id>189747</id>
+      <uid>mih-88-23b28e79a76e60913c8c94c9@ehc-sursee.local</uid>
 
-      <type_event>GA</type_event>
-      <event>Spiel (auswärts)</event>
-      <title>Spiel (auswärts)</title>
+      <type_event>GH</type_event>
+      <event>Spiel</event>
+      <title>Spiel</title>
 
       <agegroup>Aktiv</agegroup>
       <agegroup_id>63</agegroup_id>
@@ -54294,20 +54292,20 @@ Betreuung: Pascal Ammann </field>
 
       <mapping_status>mapped</mapping_status>
 
-      <type>Saison</type>
-      <type_id>G3</type_id>
+      <type>Turnier</type>
+      <type_id>G2</type_id>
 
-      <opponent>EHC Worb Ladies</opponent>
+      <opponent>SC LYSS</opponent>
 
       <date>2026-12-19</date>
       <weekday>Sa</weekday>
-      <time_start>12:00</time_start>
-      <time_end>14:00</time_end>
-      <datetime_start>2026-12-19T12:00:00+02:00</datetime_start>
-      <datetime_end>2026-12-19T14:00:00+02:00</datetime_end>
+      <time_start>14:00</time_start>
+      <time_end>16:00</time_end>
+      <datetime_start>2026-12-19T14:00:00+02:00</datetime_start>
+      <datetime_end>2026-12-19T16:00:00+02:00</datetime_end>
 
-      <place>Sportzentrum Wislepark, 3076 Worb BE</place>
-      <location_id></location_id>
+      <place>Eishalle Sursee - Eisfeld</place>
+      <location_id>2297</location_id>
 
       <notes></notes>
       <description></description>
@@ -54315,27 +54313,27 @@ Betreuung: Pascal Ammann </field>
       <url></url>
 
       <source_fields>
-      <field name="id_event">173401</field>
+      <field name="id_event">189747</field>
       <field name="id_group">10782</field>
       <field name="notes"> </field>
       <field name="agegroup">Aktiv</field>
-      <field name="type">Saison</field>
-      <field name="event">Spiel (auswärts)</field>
-      <field name="type_event">GA</field>
-      <field name="place">Sportzentrum Wislepark, 3076 Worb BE</field>
+      <field name="type">Turnier</field>
+      <field name="event">Spiel</field>
+      <field name="type_event">GH</field>
+      <field name="place">Eishalle Sursee - Eisfeld</field>
       <field name="date">2026-12-19</field>
       <field name="weekday">Sa</field>
-      <field name="start">2026-12-19 12:00:00</field>
-      <field name="end">2026-12-19 14:00:00</field>
-      <field name="time_start">12:00:00</field>
-      <field name="time_end">14:00:00</field>
-      <field name="opponent">EHC Worb Ladies</field>
-      <field name="type_type">G3</field>
-      <field name="color">#f8ac59</field>
+      <field name="start">2026-12-19 14:00:00</field>
+      <field name="end">2026-12-19 16:00:00</field>
+      <field name="time_start">14:00:00</field>
+      <field name="time_end">16:00:00</field>
+      <field name="opponent">SC LYSS</field>
+      <field name="type_type">G2</field>
+      <field name="color">#1184ea</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;173401&quot;,&quot;id_group&quot;:&quot;10782&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Sportzentrum Wislepark, 3076 Worb BE&quot;,&quot;date&quot;:&quot;2026-12-19&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2026-12-19 12:00:00&quot;,&quot;end&quot;:&quot;2026-12-19 14:00:00&quot;,&quot;time_start&quot;:&quot;12:00:00&quot;,&quot;time_end&quot;:&quot;14:00:00&quot;,&quot;opponent&quot;:&quot;EHC Worb Ladies&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;189747&quot;,&quot;id_group&quot;:&quot;10782&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee - Eisfeld&quot;,&quot;date&quot;:&quot;2026-12-19&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2026-12-19 14:00:00&quot;,&quot;end&quot;:&quot;2026-12-19 16:00:00&quot;,&quot;time_start&quot;:&quot;14:00:00&quot;,&quot;time_end&quot;:&quot;16:00:00&quot;,&quot;opponent&quot;:&quot;SC LYSS&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -55062,6 +55060,72 @@ Betreuung: Pascal Ammann </field>
 
       <raw>
         <raw_json>{&quot;id_event&quot;:&quot;878292&quot;,&quot;id_group&quot;:&quot;15268&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv (1. Mannschaft)&quot;,&quot;type&quot;:&quot;Eistraining&quot;,&quot;event&quot;:&quot;Training&quot;,&quot;type_event&quot;:&quot;P&quot;,&quot;place&quot;:&quot;Eishalle Sursee - Eisfeld&quot;,&quot;date&quot;:&quot;2026-12-29&quot;,&quot;weekday&quot;:&quot;Tu&quot;,&quot;start&quot;:&quot;2026-12-29 20:15:00&quot;,&quot;end&quot;:&quot;2026-12-29 21:30:00&quot;,&quot;time_start&quot;:&quot;20:15:00&quot;,&quot;time_end&quot;:&quot;21:30:00&quot;,&quot;type_type&quot;:&quot;P2&quot;,&quot;color&quot;:&quot;#1184ea&quot;,&quot;opponent&quot;:&quot;&quot;}</raw_json>
+      </raw>
+    </event>
+    <event>
+      <id>883397</id>
+      <uid>mih-88-83f521589c4fc1e55ef68554@ehc-sursee.local</uid>
+
+      <type_event>P</type_event>
+      <event>Training</event>
+      <title>Training</title>
+
+      <agegroup>U14-U16</agegroup>
+      <agegroup_id>143</agegroup_id>
+
+      <team></team>
+      <team_id></team_id>
+
+      <practice_group>U16</practice_group>
+      <practice_group_id>14192</practice_group_id>
+
+      <category>U16</category>
+      <category_id>14192</category_id>
+
+      <mapping_status>mapped</mapping_status>
+
+      <type>Eistraining</type>
+      <type_id>P2</type_id>
+
+      <opponent></opponent>
+
+      <date>2027-01-01</date>
+      <weekday>Fr</weekday>
+      <time_start>11:00</time_start>
+      <time_end>12:30</time_end>
+      <datetime_start>2027-01-01T11:00:00+02:00</datetime_start>
+      <datetime_end>2027-01-01T12:30:00+02:00</datetime_end>
+
+      <place>Eishalle Sursee - Eisfeld</place>
+      <location_id>2297</location_id>
+
+      <notes></notes>
+      <description></description>
+
+      <url></url>
+
+      <source_fields>
+      <field name="id_event">883397</field>
+      <field name="id_group">14192</field>
+      <field name="notes"> </field>
+      <field name="agegroup">U14-U16 (U16)</field>
+      <field name="type">Eistraining</field>
+      <field name="event">Training</field>
+      <field name="type_event">P</field>
+      <field name="place">Eishalle Sursee - Eisfeld</field>
+      <field name="date">2027-01-01</field>
+      <field name="weekday">Fr</field>
+      <field name="start">2027-01-01 11:00:00</field>
+      <field name="end">2027-01-01 12:30:00</field>
+      <field name="time_start">11:00:00</field>
+      <field name="time_end">12:30:00</field>
+      <field name="type_type">P2</field>
+      <field name="color">#1184ea</field>
+      <field name="opponent"></field>
+      </source_fields>
+
+      <raw>
+        <raw_json>{&quot;id_event&quot;:&quot;883397&quot;,&quot;id_group&quot;:&quot;14192&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U14-U16 (U16)&quot;,&quot;type&quot;:&quot;Eistraining&quot;,&quot;event&quot;:&quot;Training&quot;,&quot;type_event&quot;:&quot;P&quot;,&quot;place&quot;:&quot;Eishalle Sursee - Eisfeld&quot;,&quot;date&quot;:&quot;2027-01-01&quot;,&quot;weekday&quot;:&quot;Fr&quot;,&quot;start&quot;:&quot;2027-01-01 11:00:00&quot;,&quot;end&quot;:&quot;2027-01-01 12:30:00&quot;,&quot;time_start&quot;:&quot;11:00:00&quot;,&quot;time_end&quot;:&quot;12:30:00&quot;,&quot;type_type&quot;:&quot;P2&quot;,&quot;color&quot;:&quot;#1184ea&quot;,&quot;opponent&quot;:&quot;&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -64290,7 +64354,7 @@ Betreuung: </field>
       <place>Sportpark Olten (Aussenfeld)</place>
       <location_id></location_id>
 
-      <notes>Pikett: Sina Lustenberger
+      <notes>Pikett: Adrian Haas
 Betreuung: Pascal Ammann</notes>
       <description></description>
 
@@ -64299,7 +64363,7 @@ Betreuung: Pascal Ammann</notes>
       <source_fields>
       <field name="id_event">176531</field>
       <field name="id_group">10323</field>
-      <field name="notes">Pikett: Sina Lustenberger
+      <field name="notes">Pikett: Adrian Haas
 Betreuung: Pascal Ammann </field>
       <field name="agegroup">Erfassungsstufe</field>
       <field name="type">Turnier</field>
@@ -64318,7 +64382,7 @@ Betreuung: Pascal Ammann </field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;176531&quot;,&quot;id_group&quot;:&quot;10323&quot;,&quot;notes&quot;:&quot;Pikett: Sina Lustenberger\r\nBetreuung: Pascal Ammann &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Sportpark Olten (Aussenfeld)&quot;,&quot;date&quot;:&quot;2027-01-31&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2027-01-31 17:00:00&quot;,&quot;end&quot;:&quot;2027-01-31 19:30:00&quot;,&quot;time_start&quot;:&quot;17:00:00&quot;,&quot;time_end&quot;:&quot;19:30:00&quot;,&quot;opponent&quot;:&quot;Argovia, Olten, LUNOXX&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;176531&quot;,&quot;id_group&quot;:&quot;10323&quot;,&quot;notes&quot;:&quot;Pikett: Adrian Haas\r\nBetreuung: Pascal Ammann &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Sportpark Olten (Aussenfeld)&quot;,&quot;date&quot;:&quot;2027-01-31&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2027-01-31 17:00:00&quot;,&quot;end&quot;:&quot;2027-01-31 19:30:00&quot;,&quot;time_start&quot;:&quot;17:00:00&quot;,&quot;time_end&quot;:&quot;19:30:00&quot;,&quot;opponent&quot;:&quot;Argovia, Olten, LUNOXX&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
       </raw>
     </event>
     <event>
