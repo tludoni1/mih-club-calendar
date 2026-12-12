@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-12T06:13:04.614Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1109">
+<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-12T22:36:05.421Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1109">
   <events>
     <event>
       <id>747253</id>
@@ -51981,7 +51981,7 @@ Coach: Thomas Felder </field>
       <type>Saison</type>
       <type_id>G3</type_id>
 
-      <opponent>Argovia Stars</opponent>
+      <opponent>Argovia Stars (4-5)</opponent>
 
       <date>2026-12-12</date>
       <weekday>Sa</weekday>
@@ -52010,16 +52010,16 @@ Coach: Thomas Felder </field>
       <field name="date">2026-12-12</field>
       <field name="weekday">Sa</field>
       <field name="start">2026-12-12 11:30:00</field>
-      <field name="end">2026-12-12 13:30:00</field>
+      <field name="end">2026-12-12 13:30:18</field>
       <field name="time_start">11:30:00</field>
-      <field name="time_end">13:30:00</field>
-      <field name="opponent">Argovia Stars</field>
+      <field name="time_end">13:30:18</field>
+      <field name="opponent">Argovia Stars (4-5)</field>
       <field name="type_type">G3</field>
       <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;173458&quot;,&quot;id_group&quot;:&quot;10326&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U14-U16&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee, 6210 Sursee LU&quot;,&quot;date&quot;:&quot;2026-12-12&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2026-12-12 11:30:00&quot;,&quot;end&quot;:&quot;2026-12-12 13:30:00&quot;,&quot;time_start&quot;:&quot;11:30:00&quot;,&quot;time_end&quot;:&quot;13:30:00&quot;,&quot;opponent&quot;:&quot;Argovia Stars&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;173458&quot;,&quot;id_group&quot;:&quot;10326&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U14-U16&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee, 6210 Sursee LU&quot;,&quot;date&quot;:&quot;2026-12-12&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2026-12-12 11:30:00&quot;,&quot;end&quot;:&quot;2026-12-12 13:30:18&quot;,&quot;time_start&quot;:&quot;11:30:00&quot;,&quot;time_end&quot;:&quot;13:30:18&quot;,&quot;opponent&quot;:&quot;Argovia Stars (4-5)&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -52183,14 +52183,14 @@ Betreuung: Pascal Ammann </field>
       <type>Saison</type>
       <type_id>G3</type_id>
 
-      <opponent>EHC Zunzgen-Sissach</opponent>
+      <opponent>EHC Zunzgen-Sissach (5-3)</opponent>
 
       <date>2026-12-12</date>
       <weekday>Sa</weekday>
       <time_start>17:30</time_start>
-      <time_end>19:30</time_end>
+      <time_end>19:38</time_end>
       <datetime_start>2026-12-12T17:30:00+02:00</datetime_start>
-      <datetime_end>2026-12-12T19:30:00+02:00</datetime_end>
+      <datetime_end>2026-12-12T19:38:00+02:00</datetime_end>
 
       <place>Genossenschaft Kunsteisbahn Sissach, 4450 Sissach BL</place>
       <location_id></location_id>
@@ -52212,16 +52212,16 @@ Betreuung: Pascal Ammann </field>
       <field name="date">2026-12-12</field>
       <field name="weekday">Sa</field>
       <field name="start">2026-12-12 17:30:00</field>
-      <field name="end">2026-12-12 19:30:00</field>
+      <field name="end">2026-12-12 19:38:55</field>
       <field name="time_start">17:30:00</field>
-      <field name="time_end">19:30:00</field>
-      <field name="opponent">EHC Zunzgen-Sissach</field>
+      <field name="time_end">19:38:55</field>
+      <field name="opponent">EHC Zunzgen-Sissach (5-3)</field>
       <field name="type_type">G3</field>
       <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;170200&quot;,&quot;id_group&quot;:&quot;10780&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Genossenschaft Kunsteisbahn Sissach, 4450 Sissach BL&quot;,&quot;date&quot;:&quot;2026-12-12&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2026-12-12 17:30:00&quot;,&quot;end&quot;:&quot;2026-12-12 19:30:00&quot;,&quot;time_start&quot;:&quot;17:30:00&quot;,&quot;time_end&quot;:&quot;19:30:00&quot;,&quot;opponent&quot;:&quot;EHC Zunzgen-Sissach&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;170200&quot;,&quot;id_group&quot;:&quot;10780&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Genossenschaft Kunsteisbahn Sissach, 4450 Sissach BL&quot;,&quot;date&quot;:&quot;2026-12-12&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2026-12-12 17:30:00&quot;,&quot;end&quot;:&quot;2026-12-12 19:38:55&quot;,&quot;time_start&quot;:&quot;17:30:00&quot;,&quot;time_end&quot;:&quot;19:38:55&quot;,&quot;opponent&quot;:&quot;EHC Zunzgen-Sissach (5-3)&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -57013,7 +57013,8 @@ Betreuung: Pascal Ammann </field>
       <place>Kunsteisbahn Zingel</place>
       <location_id></location_id>
 
-      <notes>Pikett: Darian Ammann</notes>
+      <notes>Pikett: Darian Ammann
+Betreuung: Severine Ramseier</notes>
       <description></description>
 
       <url></url>
@@ -57021,7 +57022,8 @@ Betreuung: Pascal Ammann </field>
       <source_fields>
       <field name="id_event">176526</field>
       <field name="id_group">10323</field>
-      <field name="notes">Pikett: Darian Ammann </field>
+      <field name="notes">Pikett: Darian Ammann
+Betreuung: Severine Ramseier </field>
       <field name="agegroup">Erfassungsstufe</field>
       <field name="type">Turnier</field>
       <field name="event">Spiel (auswärts)</field>
@@ -57039,7 +57041,7 @@ Betreuung: Pascal Ammann </field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;176526&quot;,&quot;id_group&quot;:&quot;10323&quot;,&quot;notes&quot;:&quot;Pikett: Darian Ammann &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Kunsteisbahn Zingel&quot;,&quot;date&quot;:&quot;2027-01-09&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2027-01-09 11:00:00&quot;,&quot;end&quot;:&quot;2027-01-09 13:30:00&quot;,&quot;time_start&quot;:&quot;11:00:00&quot;,&quot;time_end&quot;:&quot;13:30:00&quot;,&quot;opponent&quot;:&quot;Innerschwyz, LUNOXX, Innerschwyz&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;176526&quot;,&quot;id_group&quot;:&quot;10323&quot;,&quot;notes&quot;:&quot;Pikett: Darian Ammann\r\nBetreuung: Severine Ramseier &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Kunsteisbahn Zingel&quot;,&quot;date&quot;:&quot;2027-01-09&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2027-01-09 11:00:00&quot;,&quot;end&quot;:&quot;2027-01-09 13:30:00&quot;,&quot;time_start&quot;:&quot;11:00:00&quot;,&quot;time_end&quot;:&quot;13:30:00&quot;,&quot;opponent&quot;:&quot;Innerschwyz, LUNOXX, Innerschwyz&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -62034,8 +62036,7 @@ Betreuer: Lustenberger Pascal </field>
       <location_id>2297</location_id>
 
       <notes>Betreuung: Pascal Ammann
-1.Pikett: Marc Vogel
-2.Pikett Nora</notes>
+Pikett Nora Theiler</notes>
       <description></description>
 
       <url></url>
@@ -62044,8 +62045,7 @@ Betreuer: Lustenberger Pascal </field>
       <field name="id_event">176527</field>
       <field name="id_group">10323</field>
       <field name="notes">Betreuung: Pascal Ammann
-1.Pikett: Marc Vogel
-2.Pikett Nora </field>
+Pikett Nora Theiler </field>
       <field name="agegroup">Erfassungsstufe</field>
       <field name="type">Turnier</field>
       <field name="event">Spiel</field>
@@ -62063,7 +62063,7 @@ Betreuer: Lustenberger Pascal </field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;176527&quot;,&quot;id_group&quot;:&quot;10323&quot;,&quot;notes&quot;:&quot;Betreuung: Pascal Ammann\r\n1.Pikett: Marc Vogel\r\n2.Pikett Nora &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee - Eisfeld&quot;,&quot;date&quot;:&quot;2027-01-23&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2027-01-23 11:30:00&quot;,&quot;end&quot;:&quot;2027-01-23 14:00:00&quot;,&quot;time_start&quot;:&quot;11:30:00&quot;,&quot;time_end&quot;:&quot;14:00:00&quot;,&quot;opponent&quot;:&quot;Innerschwyz, LUNOXX, Innerschwyz&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;176527&quot;,&quot;id_group&quot;:&quot;10323&quot;,&quot;notes&quot;:&quot;Betreuung: Pascal Ammann\r\nPikett Nora Theiler &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee - Eisfeld&quot;,&quot;date&quot;:&quot;2027-01-23&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2027-01-23 11:30:00&quot;,&quot;end&quot;:&quot;2027-01-23 14:00:00&quot;,&quot;time_start&quot;:&quot;11:30:00&quot;,&quot;time_end&quot;:&quot;14:00:00&quot;,&quot;opponent&quot;:&quot;Innerschwyz, LUNOXX, Innerschwyz&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -64023,7 +64023,8 @@ Betreuung: </field>
       <place>Schüwo Park Wohlen</place>
       <location_id></location_id>
 
-      <notes>1.Pikett: Leo Grossmann</notes>
+      <notes>1.Pikett: Noe Hecht
+2.Pikett: Leo Grossmann</notes>
       <description></description>
 
       <url></url>
@@ -64031,8 +64032,8 @@ Betreuung: </field>
       <source_fields>
       <field name="id_event">176507</field>
       <field name="id_group">10321</field>
-      <field name="notes">1.Pikett: Leo Grossmann
- </field>
+      <field name="notes">1.Pikett: Noe Hecht
+2.Pikett: Leo Grossmann </field>
       <field name="agegroup">Erfassungsstufe</field>
       <field name="type">Turnier</field>
       <field name="event">Spiel (auswärts)</field>
@@ -64050,7 +64051,7 @@ Betreuung: </field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;176507&quot;,&quot;id_group&quot;:&quot;10321&quot;,&quot;notes&quot;:&quot;1.Pikett: Leo Grossmann\r\n &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Schüwo Park Wohlen&quot;,&quot;date&quot;:&quot;2027-01-31&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2027-01-31 09:15:00&quot;,&quot;end&quot;:&quot;2027-01-31 11:45:00&quot;,&quot;time_start&quot;:&quot;09:15:00&quot;,&quot;time_end&quot;:&quot;11:45:00&quot;,&quot;opponent&quot;:&quot;Luzern, Wohlen, Olten&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;176507&quot;,&quot;id_group&quot;:&quot;10321&quot;,&quot;notes&quot;:&quot;1.Pikett: Noe Hecht\r\n2.Pikett: Leo Grossmann &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Schüwo Park Wohlen&quot;,&quot;date&quot;:&quot;2027-01-31&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2027-01-31 09:15:00&quot;,&quot;end&quot;:&quot;2027-01-31 11:45:00&quot;,&quot;time_start&quot;:&quot;09:15:00&quot;,&quot;time_end&quot;:&quot;11:45:00&quot;,&quot;opponent&quot;:&quot;Luzern, Wohlen, Olten&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
       </raw>
     </event>
     <event>
