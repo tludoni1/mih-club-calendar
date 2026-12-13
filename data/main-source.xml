@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-13T04:57:30.567Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1109">
+<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-13T22:05:14.718Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1109">
   <events>
     <event>
       <id>747253</id>
@@ -52315,14 +52315,14 @@ Betreuung: Pascal Ammann </field>
       <type>Saison</type>
       <type_id>G3</type_id>
 
-      <opponent>GDT Bellinzona</opponent>
+      <opponent>GDT Bellinzona (1-3)</opponent>
 
       <date>2026-12-13</date>
       <weekday>Su</weekday>
       <time_start>16:45</time_start>
-      <time_end>18:45</time_end>
+      <time_end>18:42</time_end>
       <datetime_start>2026-12-13T16:45:00+02:00</datetime_start>
-      <datetime_end>2026-12-13T18:45:00+02:00</datetime_end>
+      <datetime_end>2026-12-13T18:42:00+02:00</datetime_end>
 
       <place>Centro Sportivo, 6500 Bellinzona TI</place>
       <location_id></location_id>
@@ -52344,16 +52344,16 @@ Betreuung: Pascal Ammann </field>
       <field name="date">2026-12-13</field>
       <field name="weekday">Su</field>
       <field name="start">2026-12-13 16:45:00</field>
-      <field name="end">2026-12-13 18:45:00</field>
+      <field name="end">2026-12-13 18:42:45</field>
       <field name="time_start">16:45:00</field>
-      <field name="time_end">18:45:00</field>
-      <field name="opponent">GDT Bellinzona</field>
+      <field name="time_end">18:42:45</field>
+      <field name="opponent">GDT Bellinzona (1-3)</field>
       <field name="type_type">G3</field>
       <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;173438&quot;,&quot;id_group&quot;:&quot;10328&quot;,&quot;notes&quot;:&quot;Wir gehen mit dem Büsli, benötigen aber noch 4 Plätze für &quot;,&quot;agegroup&quot;:&quot;U18-U21&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Centro Sportivo, 6500 Bellinzona TI&quot;,&quot;date&quot;:&quot;2026-12-13&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2026-12-13 16:45:00&quot;,&quot;end&quot;:&quot;2026-12-13 18:45:00&quot;,&quot;time_start&quot;:&quot;16:45:00&quot;,&quot;time_end&quot;:&quot;18:45:00&quot;,&quot;opponent&quot;:&quot;GDT Bellinzona&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;173438&quot;,&quot;id_group&quot;:&quot;10328&quot;,&quot;notes&quot;:&quot;Wir gehen mit dem Büsli, benötigen aber noch 4 Plätze für &quot;,&quot;agegroup&quot;:&quot;U18-U21&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Centro Sportivo, 6500 Bellinzona TI&quot;,&quot;date&quot;:&quot;2026-12-13&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2026-12-13 16:45:00&quot;,&quot;end&quot;:&quot;2026-12-13 18:42:45&quot;,&quot;time_start&quot;:&quot;16:45:00&quot;,&quot;time_end&quot;:&quot;18:42:45&quot;,&quot;opponent&quot;:&quot;GDT Bellinzona (1-3)&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -52381,14 +52381,14 @@ Betreuung: Pascal Ammann </field>
       <type>Saison</type>
       <type_id>G3</type_id>
 
-      <opponent>Beo Young Yetis</opponent>
+      <opponent>Beo Young Yetis (2-4)</opponent>
 
       <date>2026-12-13</date>
       <weekday>Su</weekday>
       <time_start>17:00</time_start>
-      <time_end>19:00</time_end>
+      <time_end>18:56</time_end>
       <datetime_start>2026-12-13T17:00:00+02:00</datetime_start>
-      <datetime_end>2026-12-13T19:00:00+02:00</datetime_end>
+      <datetime_end>2026-12-13T18:56:00+02:00</datetime_end>
 
       <place>Eissportzentrum Jungfrau, 3800 Matten b. Interlaken BE</place>
       <location_id></location_id>
@@ -52410,16 +52410,16 @@ Betreuung: Pascal Ammann </field>
       <field name="date">2026-12-13</field>
       <field name="weekday">Su</field>
       <field name="start">2026-12-13 17:00:00</field>
-      <field name="end">2026-12-13 19:00:00</field>
+      <field name="end">2026-12-13 18:56:05</field>
       <field name="time_start">17:00:00</field>
-      <field name="time_end">19:00:00</field>
-      <field name="opponent">Beo Young Yetis</field>
+      <field name="time_end">18:56:05</field>
+      <field name="opponent">Beo Young Yetis (2-4)</field>
       <field name="type_type">G3</field>
       <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;173417&quot;,&quot;id_group&quot;:&quot;10329&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U18-U21&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Eissportzentrum Jungfrau, 3800 Matten b. Interlaken BE&quot;,&quot;date&quot;:&quot;2026-12-13&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2026-12-13 17:00:00&quot;,&quot;end&quot;:&quot;2026-12-13 19:00:00&quot;,&quot;time_start&quot;:&quot;17:00:00&quot;,&quot;time_end&quot;:&quot;19:00:00&quot;,&quot;opponent&quot;:&quot;Beo Young Yetis&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;173417&quot;,&quot;id_group&quot;:&quot;10329&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U18-U21&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Eissportzentrum Jungfrau, 3800 Matten b. Interlaken BE&quot;,&quot;date&quot;:&quot;2026-12-13&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2026-12-13 17:00:00&quot;,&quot;end&quot;:&quot;2026-12-13 18:56:05&quot;,&quot;time_start&quot;:&quot;17:00:00&quot;,&quot;time_end&quot;:&quot;18:56:05&quot;,&quot;opponent&quot;:&quot;Beo Young Yetis (2-4)&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -52447,14 +52447,14 @@ Betreuung: Pascal Ammann </field>
       <type>Saison</type>
       <type_id>G3</type_id>
 
-      <opponent>LUNOXX Reinach</opponent>
+      <opponent>LUNOXX Reinach (7-9)</opponent>
 
       <date>2026-12-13</date>
       <weekday>Su</weekday>
       <time_start>17:30</time_start>
-      <time_end>19:30</time_end>
+      <time_end>19:26</time_end>
       <datetime_start>2026-12-13T17:30:00+02:00</datetime_start>
-      <datetime_end>2026-12-13T19:30:00+02:00</datetime_end>
+      <datetime_end>2026-12-13T19:26:00+02:00</datetime_end>
 
       <place>Eishalle Sursee, 6210 Sursee LU</place>
       <location_id></location_id>
@@ -52476,16 +52476,16 @@ Betreuung: Pascal Ammann </field>
       <field name="date">2026-12-13</field>
       <field name="weekday">Su</field>
       <field name="start">2026-12-13 17:30:00</field>
-      <field name="end">2026-12-13 19:30:00</field>
+      <field name="end">2026-12-13 19:26:35</field>
       <field name="time_start">17:30:00</field>
-      <field name="time_end">19:30:00</field>
-      <field name="opponent">LUNOXX Reinach</field>
+      <field name="time_end">19:26:35</field>
+      <field name="opponent">LUNOXX Reinach (7-9)</field>
       <field name="type_type">G3</field>
       <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;173535&quot;,&quot;id_group&quot;:&quot;10325&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U14-U16&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee, 6210 Sursee LU&quot;,&quot;date&quot;:&quot;2026-12-13&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2026-12-13 17:30:00&quot;,&quot;end&quot;:&quot;2026-12-13 19:30:00&quot;,&quot;time_start&quot;:&quot;17:30:00&quot;,&quot;time_end&quot;:&quot;19:30:00&quot;,&quot;opponent&quot;:&quot;LUNOXX Reinach&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;173535&quot;,&quot;id_group&quot;:&quot;10325&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U14-U16&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee, 6210 Sursee LU&quot;,&quot;date&quot;:&quot;2026-12-13&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2026-12-13 17:30:00&quot;,&quot;end&quot;:&quot;2026-12-13 19:26:35&quot;,&quot;time_start&quot;:&quot;17:30:00&quot;,&quot;time_end&quot;:&quot;19:26:35&quot;,&quot;opponent&quot;:&quot;LUNOXX Reinach (7-9)&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
