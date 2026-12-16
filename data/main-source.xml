@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-16T06:10:44.967Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1111">
+<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-16T21:26:48.320Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1111">
   <events>
     <event>
       <id>747253</id>
@@ -54695,15 +54695,15 @@ Betreuung: Pascal Ammann </field>
 
       <date>2026-12-20</date>
       <weekday>Su</weekday>
-      <time_start>15:30</time_start>
-      <time_end>17:30</time_end>
-      <datetime_start>2026-12-20T15:30:00+02:00</datetime_start>
-      <datetime_end>2026-12-20T17:30:00+02:00</datetime_end>
+      <time_start>14:00</time_start>
+      <time_end>16:00</time_end>
+      <datetime_start>2026-12-20T14:00:00+02:00</datetime_start>
+      <datetime_end>2026-12-20T16:00:00+02:00</datetime_end>
 
-      <place>Pista Ghiaccio Lovald, 6637 Sonogno TI</place>
+      <place>Pista ghiaccio in Bola, Faido TI</place>
       <location_id></location_id>
 
-      <notes></notes>
+      <notes>Fahrer für Büsli noch offen.</notes>
       <description></description>
 
       <url></url>
@@ -54711,25 +54711,25 @@ Betreuung: Pascal Ammann </field>
       <source_fields>
       <field name="id_event">173439</field>
       <field name="id_group">10328</field>
-      <field name="notes"> </field>
+      <field name="notes">Fahrer für Büsli noch offen. </field>
       <field name="agegroup">U18-U21</field>
       <field name="type">Saison</field>
       <field name="event">Spiel (auswärts)</field>
       <field name="type_event">GA</field>
-      <field name="place">Pista Ghiaccio Lovald, 6637 Sonogno TI</field>
+      <field name="place">Pista ghiaccio in Bola, Faido TI</field>
       <field name="date">2026-12-20</field>
       <field name="weekday">Su</field>
-      <field name="start">2026-12-20 15:30:00</field>
-      <field name="end">2026-12-20 17:30:00</field>
-      <field name="time_start">15:30:00</field>
-      <field name="time_end">17:30:00</field>
+      <field name="start">2026-12-20 14:00:00</field>
+      <field name="end">2026-12-20 16:00:00</field>
+      <field name="time_start">14:00:00</field>
+      <field name="time_end">16:00:00</field>
       <field name="opponent">HC Rivers</field>
       <field name="type_type">G3</field>
       <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;173439&quot;,&quot;id_group&quot;:&quot;10328&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U18-U21&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Pista Ghiaccio Lovald, 6637 Sonogno TI&quot;,&quot;date&quot;:&quot;2026-12-20&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2026-12-20 15:30:00&quot;,&quot;end&quot;:&quot;2026-12-20 17:30:00&quot;,&quot;time_start&quot;:&quot;15:30:00&quot;,&quot;time_end&quot;:&quot;17:30:00&quot;,&quot;opponent&quot;:&quot;HC Rivers&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;173439&quot;,&quot;id_group&quot;:&quot;10328&quot;,&quot;notes&quot;:&quot;Fahrer für Büsli noch offen. &quot;,&quot;agegroup&quot;:&quot;U18-U21&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Pista ghiaccio in Bola, Faido TI&quot;,&quot;date&quot;:&quot;2026-12-20&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2026-12-20 14:00:00&quot;,&quot;end&quot;:&quot;2026-12-20 16:00:00&quot;,&quot;time_start&quot;:&quot;14:00:00&quot;,&quot;time_end&quot;:&quot;16:00:00&quot;,&quot;opponent&quot;:&quot;HC Rivers&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
