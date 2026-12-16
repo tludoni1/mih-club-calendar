@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-15T10:22:27.444Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1111">
+<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-16T02:32:14.738Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1111">
   <events>
     <event>
       <id>747253</id>
@@ -57213,7 +57213,8 @@ Betreuung: Severine Ramseier </field>
       <place>Eishalle Sursee - Eisfeld</place>
       <location_id>2297</location_id>
 
-      <notes>Pikett: Candan Alan</notes>
+      <notes>Pikett: Candan Alan
+Betreuerin: Weibel Jeannine</notes>
       <description></description>
 
       <url></url>
@@ -57221,7 +57222,8 @@ Betreuung: Severine Ramseier </field>
       <source_fields>
       <field name="id_event">176370</field>
       <field name="id_group">10319</field>
-      <field name="notes">Pikett: Candan Alan </field>
+      <field name="notes">Pikett: Candan Alan
+Betreuerin: Weibel Jeannine </field>
       <field name="agegroup">Erfassungsstufe</field>
       <field name="type">Turnier</field>
       <field name="event">Spiel</field>
@@ -57239,7 +57241,7 @@ Betreuung: Severine Ramseier </field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;176370&quot;,&quot;id_group&quot;:&quot;10319&quot;,&quot;notes&quot;:&quot;Pikett: Candan Alan &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee - Eisfeld&quot;,&quot;date&quot;:&quot;2027-01-09&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2027-01-09 11:30:00&quot;,&quot;end&quot;:&quot;2027-01-09 14:00:00&quot;,&quot;time_start&quot;:&quot;11:30:00&quot;,&quot;time_end&quot;:&quot;14:00:00&quot;,&quot;opponent&quot;:&quot;Luzern, EV Zug, LUNOXX&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;176370&quot;,&quot;id_group&quot;:&quot;10319&quot;,&quot;notes&quot;:&quot;Pikett: Candan Alan\r\nBetreuerin: Weibel Jeannine &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee - Eisfeld&quot;,&quot;date&quot;:&quot;2027-01-09&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2027-01-09 11:30:00&quot;,&quot;end&quot;:&quot;2027-01-09 14:00:00&quot;,&quot;time_start&quot;:&quot;11:30:00&quot;,&quot;time_end&quot;:&quot;14:00:00&quot;,&quot;opponent&quot;:&quot;Luzern, EV Zug, LUNOXX&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -59657,7 +59659,8 @@ Betreuer: Lustenberger Pascal </field>
       <place>OYM Hall Zug (Bosshard Arena)</place>
       <location_id></location_id>
 
-      <notes>Pikett: Kunz Nilo</notes>
+      <notes>Pikett: Kunz Nilo
+Betreuerin: Penasa Gaby</notes>
       <description></description>
 
       <url></url>
@@ -59665,7 +59668,8 @@ Betreuer: Lustenberger Pascal </field>
       <source_fields>
       <field name="id_event">176169</field>
       <field name="id_group">10318</field>
-      <field name="notes">Pikett: Kunz Nilo </field>
+      <field name="notes">Pikett: Kunz Nilo
+Betreuerin: Penasa Gaby </field>
       <field name="agegroup">Erfassungsstufe</field>
       <field name="type">Turnier</field>
       <field name="event">Spiel (auswärts)</field>
@@ -59683,7 +59687,7 @@ Betreuer: Lustenberger Pascal </field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;176169&quot;,&quot;id_group&quot;:&quot;10318&quot;,&quot;notes&quot;:&quot;Pikett: Kunz Nilo &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;OYM Hall Zug (Bosshard Arena)&quot;,&quot;date&quot;:&quot;2027-01-16&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2027-01-16 12:30:00&quot;,&quot;end&quot;:&quot;2027-01-16 15:00:00&quot;,&quot;time_start&quot;:&quot;12:30:00&quot;,&quot;time_end&quot;:&quot;15:00:00&quot;,&quot;opponent&quot;:&quot;EV Zug, Luzern, Innerschwyz&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;176169&quot;,&quot;id_group&quot;:&quot;10318&quot;,&quot;notes&quot;:&quot;Pikett: Kunz Nilo\r\nBetreuerin: Penasa Gaby &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;OYM Hall Zug (Bosshard Arena)&quot;,&quot;date&quot;:&quot;2027-01-16&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2027-01-16 12:30:00&quot;,&quot;end&quot;:&quot;2027-01-16 15:00:00&quot;,&quot;time_start&quot;:&quot;12:30:00&quot;,&quot;time_end&quot;:&quot;15:00:00&quot;,&quot;opponent&quot;:&quot;EV Zug, Luzern, Innerschwyz&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -64223,7 +64227,8 @@ Betreuung: </field>
       <place>Academy Arena Zug</place>
       <location_id></location_id>
 
-      <notes>Pikett: Lustenberger Dario</notes>
+      <notes>Pikett: Lustenberger Dario
+Betreuerin: Ramseier Severine</notes>
       <description></description>
 
       <url></url>
@@ -64231,7 +64236,8 @@ Betreuung: </field>
       <source_fields>
       <field name="id_event">176367</field>
       <field name="id_group">10319</field>
-      <field name="notes">Pikett: Lustenberger Dario </field>
+      <field name="notes">Pikett: Lustenberger Dario
+Betreuerin: Ramseier Severine </field>
       <field name="agegroup">Erfassungsstufe</field>
       <field name="type">Turnier</field>
       <field name="event">Spiel (auswärts)</field>
@@ -64249,7 +64255,7 @@ Betreuung: </field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;176367&quot;,&quot;id_group&quot;:&quot;10319&quot;,&quot;notes&quot;:&quot;Pikett: Lustenberger Dario &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Academy Arena Zug&quot;,&quot;date&quot;:&quot;2027-01-31&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2027-01-31 15:00:00&quot;,&quot;end&quot;:&quot;2027-01-31 17:30:00&quot;,&quot;time_start&quot;:&quot;15:00:00&quot;,&quot;time_end&quot;:&quot;17:30:00&quot;,&quot;opponent&quot;:&quot;EV Zug, LUNOXX, Innerschwyz&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;176367&quot;,&quot;id_group&quot;:&quot;10319&quot;,&quot;notes&quot;:&quot;Pikett: Lustenberger Dario\r\nBetreuerin: Ramseier Severine &quot;,&quot;agegroup&quot;:&quot;Erfassungsstufe&quot;,&quot;type&quot;:&quot;Turnier&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Academy Arena Zug&quot;,&quot;date&quot;:&quot;2027-01-31&quot;,&quot;weekday&quot;:&quot;Su&quot;,&quot;start&quot;:&quot;2027-01-31 15:00:00&quot;,&quot;end&quot;:&quot;2027-01-31 17:30:00&quot;,&quot;time_start&quot;:&quot;15:00:00&quot;,&quot;time_end&quot;:&quot;17:30:00&quot;,&quot;opponent&quot;:&quot;EV Zug, LUNOXX, Innerschwyz&quot;,&quot;type_type&quot;:&quot;G2&quot;,&quot;color&quot;:&quot;#1184ea&quot;}</raw_json>
       </raw>
     </event>
     <event>
