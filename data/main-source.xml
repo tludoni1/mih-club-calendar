@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-17T18:07:21.459Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1111">
+<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-18T13:12:04.853Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1111">
   <events>
     <event>
       <id>747253</id>
@@ -53899,14 +53899,14 @@ Betreuung: Pascal Ammann </field>
       <type>Saison</type>
       <type_id>G3</type_id>
 
-      <opponent>EHC Worb Ladies</opponent>
+      <opponent>EHC Worb Ladies (4-0)</opponent>
 
       <date>2026-12-17</date>
       <weekday>Th</weekday>
       <time_start>20:30</time_start>
-      <time_end>22:30</time_end>
+      <time_end>22:21</time_end>
       <datetime_start>2026-12-17T20:30:00+02:00</datetime_start>
-      <datetime_end>2026-12-17T22:30:00+02:00</datetime_end>
+      <datetime_end>2026-12-17T22:21:00+02:00</datetime_end>
 
       <place>Sportzentrum Wislepark, 3076 Worb BE</place>
       <location_id></location_id>
@@ -53928,16 +53928,16 @@ Betreuung: Pascal Ammann </field>
       <field name="date">2026-12-17</field>
       <field name="weekday">Th</field>
       <field name="start">2026-12-17 20:30:00</field>
-      <field name="end">2026-12-17 22:30:00</field>
+      <field name="end">2026-12-17 22:21:27</field>
       <field name="time_start">20:30:00</field>
-      <field name="time_end">22:30:00</field>
-      <field name="opponent">EHC Worb Ladies</field>
+      <field name="time_end">22:21:27</field>
+      <field name="opponent">EHC Worb Ladies (4-0)</field>
       <field name="type_type">G3</field>
       <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;173401&quot;,&quot;id_group&quot;:&quot;10782&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Sportzentrum Wislepark, 3076 Worb BE&quot;,&quot;date&quot;:&quot;2026-12-17&quot;,&quot;weekday&quot;:&quot;Th&quot;,&quot;start&quot;:&quot;2026-12-17 20:30:00&quot;,&quot;end&quot;:&quot;2026-12-17 22:30:00&quot;,&quot;time_start&quot;:&quot;20:30:00&quot;,&quot;time_end&quot;:&quot;22:30:00&quot;,&quot;opponent&quot;:&quot;EHC Worb Ladies&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;173401&quot;,&quot;id_group&quot;:&quot;10782&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Sportzentrum Wislepark, 3076 Worb BE&quot;,&quot;date&quot;:&quot;2026-12-17&quot;,&quot;weekday&quot;:&quot;Th&quot;,&quot;start&quot;:&quot;2026-12-17 20:30:00&quot;,&quot;end&quot;:&quot;2026-12-17 22:21:27&quot;,&quot;time_start&quot;:&quot;20:30:00&quot;,&quot;time_end&quot;:&quot;22:21:27&quot;,&quot;opponent&quot;:&quot;EHC Worb Ladies (4-0)&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
