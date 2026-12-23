@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-22T19:42:08.268Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1115">
+<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-23T14:12:51.739Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1115">
   <events>
     <event>
       <id>747253</id>
@@ -55153,14 +55153,14 @@ Betreuung: Pascal Ammann </field>
       <type>Saison</type>
       <type_id>G3</type_id>
 
-      <opponent>EHC Koppigen</opponent>
+      <opponent>EHC Koppigen (5-1)</opponent>
 
       <date>2026-12-22</date>
       <weekday>Tu</weekday>
       <time_start>20:30</time_start>
-      <time_end>22:30</time_end>
+      <time_end>22:34</time_end>
       <datetime_start>2026-12-22T20:30:00+02:00</datetime_start>
-      <datetime_end>2026-12-22T22:30:00+02:00</datetime_end>
+      <datetime_end>2026-12-22T22:34:00+02:00</datetime_end>
 
       <place>Eishalle Sursee, 6210 Sursee LU</place>
       <location_id></location_id>
@@ -55182,16 +55182,16 @@ Betreuung: Pascal Ammann </field>
       <field name="date">2026-12-22</field>
       <field name="weekday">Tu</field>
       <field name="start">2026-12-22 20:30:00</field>
-      <field name="end">2026-12-22 22:30:00</field>
+      <field name="end">2026-12-22 22:34:31</field>
       <field name="time_start">20:30:00</field>
-      <field name="time_end">22:30:00</field>
-      <field name="opponent">EHC Koppigen</field>
+      <field name="time_end">22:34:31</field>
+      <field name="opponent">EHC Koppigen (5-1)</field>
       <field name="type_type">G3</field>
       <field name="color">#f8ac59</field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;170202&quot;,&quot;id_group&quot;:&quot;10780&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee, 6210 Sursee LU&quot;,&quot;date&quot;:&quot;2026-12-22&quot;,&quot;weekday&quot;:&quot;Tu&quot;,&quot;start&quot;:&quot;2026-12-22 20:30:00&quot;,&quot;end&quot;:&quot;2026-12-22 22:30:00&quot;,&quot;time_start&quot;:&quot;20:30:00&quot;,&quot;time_end&quot;:&quot;22:30:00&quot;,&quot;opponent&quot;:&quot;EHC Koppigen&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;170202&quot;,&quot;id_group&quot;:&quot;10780&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee, 6210 Sursee LU&quot;,&quot;date&quot;:&quot;2026-12-22&quot;,&quot;weekday&quot;:&quot;Tu&quot;,&quot;start&quot;:&quot;2026-12-22 20:30:00&quot;,&quot;end&quot;:&quot;2026-12-22 22:34:31&quot;,&quot;time_start&quot;:&quot;20:30:00&quot;,&quot;time_end&quot;:&quot;22:34:31&quot;,&quot;opponent&quot;:&quot;EHC Koppigen (5-1)&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -57509,72 +57509,6 @@ Betreuerin: Weibel Jeannine </field>
       </raw>
     </event>
     <event>
-      <id>184219</id>
-      <uid>mih-88-bd3f41ae85b32b5b22e661d7@ehc-sursee.local</uid>
-
-      <type_event>GH</type_event>
-      <event>Spiel</event>
-      <title>Spiel</title>
-
-      <agegroup>U14-U16</agegroup>
-      <agegroup_id>143</agegroup_id>
-
-      <team>U16-A I</team>
-      <team_id>10326</team_id>
-
-      <practice_group></practice_group>
-      <practice_group_id></practice_group_id>
-
-      <category>U16-A I</category>
-      <category_id>10326</category_id>
-
-      <mapping_status>mapped</mapping_status>
-
-      <type>Saison</type>
-      <type_id>G3</type_id>
-
-      <opponent>HC NWU Red</opponent>
-
-      <date>2027-01-09</date>
-      <weekday>Sa</weekday>
-      <time_start>17:15</time_start>
-      <time_end>22:00</time_end>
-      <datetime_start>2027-01-09T17:15:00+02:00</datetime_start>
-      <datetime_end>2027-01-09T22:00:00+02:00</datetime_end>
-
-      <place>Eishalle Sursee, 6210 Sursee LU</place>
-      <location_id></location_id>
-
-      <notes></notes>
-      <description></description>
-
-      <url></url>
-
-      <source_fields>
-      <field name="id_event">184219</field>
-      <field name="id_group">10326</field>
-      <field name="notes"> </field>
-      <field name="agegroup">U14-U16</field>
-      <field name="type">Saison</field>
-      <field name="event">Spiel</field>
-      <field name="type_event">GH</field>
-      <field name="place">Eishalle Sursee, 6210 Sursee LU</field>
-      <field name="date">2027-01-09</field>
-      <field name="weekday">Sa</field>
-      <field name="start">2027-01-09 17:15:00</field>
-      <field name="end">2027-01-09 22:00:00</field>
-      <field name="time_start">17:15:00</field>
-      <field name="time_end">22:00:00</field>
-      <field name="opponent">HC NWU Red</field>
-      <field name="type_type">G3</field>
-      <field name="color">#f8ac59</field>
-      </source_fields>
-
-      <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;184219&quot;,&quot;id_group&quot;:&quot;10326&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U14-U16&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee, 6210 Sursee LU&quot;,&quot;date&quot;:&quot;2027-01-09&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2027-01-09 17:15:00&quot;,&quot;end&quot;:&quot;2027-01-09 22:00:00&quot;,&quot;time_start&quot;:&quot;17:15:00&quot;,&quot;time_end&quot;:&quot;22:00:00&quot;,&quot;opponent&quot;:&quot;HC NWU Red&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
-      </raw>
-    </event>
-    <event>
       <id>173473</id>
       <uid>mih-88-93ece4c5c1fb877a2af207fe@ehc-sursee.local</uid>
 
@@ -57704,6 +57638,72 @@ Betreuerin: Weibel Jeannine </field>
 
       <raw>
         <raw_json>{&quot;id_event&quot;:&quot;173440&quot;,&quot;id_group&quot;:&quot;10328&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U18-U21&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Academy Arena, 6303 Zug&quot;,&quot;date&quot;:&quot;2027-01-09&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2027-01-09 18:00:00&quot;,&quot;end&quot;:&quot;2027-01-09 20:00:00&quot;,&quot;time_start&quot;:&quot;18:00:00&quot;,&quot;time_end&quot;:&quot;20:00:00&quot;,&quot;opponent&quot;:&quot;EV Zug&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+      </raw>
+    </event>
+    <event>
+      <id>184219</id>
+      <uid>mih-88-bd3f41ae85b32b5b22e661d7@ehc-sursee.local</uid>
+
+      <type_event>GH</type_event>
+      <event>Spiel</event>
+      <title>Spiel</title>
+
+      <agegroup>U14-U16</agegroup>
+      <agegroup_id>143</agegroup_id>
+
+      <team>U16-A I</team>
+      <team_id>10326</team_id>
+
+      <practice_group></practice_group>
+      <practice_group_id></practice_group_id>
+
+      <category>U16-A I</category>
+      <category_id>10326</category_id>
+
+      <mapping_status>mapped</mapping_status>
+
+      <type>Saison</type>
+      <type_id>G3</type_id>
+
+      <opponent>HC NWU Red</opponent>
+
+      <date>2027-01-09</date>
+      <weekday>Sa</weekday>
+      <time_start>20:00</time_start>
+      <time_end>23:59</time_end>
+      <datetime_start>2027-01-09T20:00:00+02:00</datetime_start>
+      <datetime_end>2027-01-09T23:59:00+02:00</datetime_end>
+
+      <place>Eishalle Sursee, 6210 Sursee LU</place>
+      <location_id></location_id>
+
+      <notes></notes>
+      <description></description>
+
+      <url></url>
+
+      <source_fields>
+      <field name="id_event">184219</field>
+      <field name="id_group">10326</field>
+      <field name="notes"> </field>
+      <field name="agegroup">U14-U16</field>
+      <field name="type">Saison</field>
+      <field name="event">Spiel</field>
+      <field name="type_event">GH</field>
+      <field name="place">Eishalle Sursee, 6210 Sursee LU</field>
+      <field name="date">2027-01-09</field>
+      <field name="weekday">Sa</field>
+      <field name="start">2027-01-09 20:00:00</field>
+      <field name="end">2027-01-09 23:59:00</field>
+      <field name="time_start">20:00:00</field>
+      <field name="time_end">23:59:00</field>
+      <field name="opponent">HC NWU Red</field>
+      <field name="type_type">G3</field>
+      <field name="color">#f8ac59</field>
+      </source_fields>
+
+      <raw>
+        <raw_json>{&quot;id_event&quot;:&quot;184219&quot;,&quot;id_group&quot;:&quot;10326&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U14-U16&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel&quot;,&quot;type_event&quot;:&quot;GH&quot;,&quot;place&quot;:&quot;Eishalle Sursee, 6210 Sursee LU&quot;,&quot;date&quot;:&quot;2027-01-09&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2027-01-09 20:00:00&quot;,&quot;end&quot;:&quot;2027-01-09 23:59:00&quot;,&quot;time_start&quot;:&quot;20:00:00&quot;,&quot;time_end&quot;:&quot;23:59:00&quot;,&quot;opponent&quot;:&quot;HC NWU Red&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -59722,7 +59722,7 @@ Betreuer: Lustenberger Pascal </field>
       <datetime_start>2027-01-16T10:30:00+02:00</datetime_start>
       <datetime_end>2027-01-16T12:30:00+02:00</datetime_end>
 
-      <place>Kunsteisbahn Genossenschaft Kandersteg, 3718 Kandersteg BE</place>
+      <place>Eissportzentrum Jungfrau, 3800 Matten b. Interlaken BE</place>
       <location_id></location_id>
 
       <notes></notes>
@@ -59738,7 +59738,7 @@ Betreuer: Lustenberger Pascal </field>
       <field name="type">Saison</field>
       <field name="event">Spiel (auswärts)</field>
       <field name="type_event">GA</field>
-      <field name="place">Kunsteisbahn Genossenschaft Kandersteg, 3718 Kandersteg BE</field>
+      <field name="place">Eissportzentrum Jungfrau, 3800 Matten b. Interlaken BE</field>
       <field name="date">2027-01-16</field>
       <field name="weekday">Sa</field>
       <field name="start">2027-01-16 10:30:00</field>
@@ -59751,7 +59751,7 @@ Betreuer: Lustenberger Pascal </field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;173461&quot;,&quot;id_group&quot;:&quot;10326&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U14-U16&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Kunsteisbahn Genossenschaft Kandersteg, 3718 Kandersteg BE&quot;,&quot;date&quot;:&quot;2027-01-16&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2027-01-16 10:30:00&quot;,&quot;end&quot;:&quot;2027-01-16 12:30:00&quot;,&quot;time_start&quot;:&quot;10:30:00&quot;,&quot;time_end&quot;:&quot;12:30:00&quot;,&quot;opponent&quot;:&quot;Beo Young Yetis&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;173461&quot;,&quot;id_group&quot;:&quot;10326&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U14-U16&quot;,&quot;type&quot;:&quot;Saison&quot;,&quot;event&quot;:&quot;Spiel (auswärts)&quot;,&quot;type_event&quot;:&quot;GA&quot;,&quot;place&quot;:&quot;Eissportzentrum Jungfrau, 3800 Matten b. Interlaken BE&quot;,&quot;date&quot;:&quot;2027-01-16&quot;,&quot;weekday&quot;:&quot;Sa&quot;,&quot;start&quot;:&quot;2027-01-16 10:30:00&quot;,&quot;end&quot;:&quot;2027-01-16 12:30:00&quot;,&quot;time_start&quot;:&quot;10:30:00&quot;,&quot;time_end&quot;:&quot;12:30:00&quot;,&quot;opponent&quot;:&quot;Beo Young Yetis&quot;,&quot;type_type&quot;:&quot;G3&quot;,&quot;color&quot;:&quot;#f8ac59&quot;}</raw_json>
       </raw>
     </event>
     <event>
