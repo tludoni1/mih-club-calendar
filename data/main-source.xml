@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2026-12-31T20:17:17.436Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1115">
+<calendar source_url="https://app.myice.hockey/clubschedulepublic.php?cid=88&amp;lid=1" api_url="https://app.myice.hockey/inc/processclubplanningpublic.php" source_type="public_club_schedule_api" club_id="88" language_id="1" exported_at="2027-01-01T15:15:41.094Z" start_date="2025-05-04" end_date="2027-05-04" event_count="1114">
   <events>
     <event>
       <id>747253</id>
@@ -56119,24 +56119,24 @@ Betreuung: Pascal Ammann </field>
       </raw>
     </event>
     <event>
-      <id>878886</id>
-      <uid>mih-88-ce01b2a4973026d39af8a542@ehc-sursee.local</uid>
+      <id>889015</id>
+      <uid>mih-88-31dc2605497ea76078224039@ehc-sursee.local</uid>
 
       <type_event>P</type_event>
       <event>Training</event>
       <title>Training</title>
 
-      <agegroup>U14-U16</agegroup>
-      <agegroup_id>143</agegroup_id>
+      <agegroup>U18-U21</agegroup>
+      <agegroup_id>144</agegroup_id>
 
       <team></team>
       <team_id></team_id>
 
-      <practice_group>Torhüter (ältere)</practice_group>
-      <practice_group_id>14331</practice_group_id>
+      <practice_group>U21</practice_group>
+      <practice_group_id>14240</practice_group_id>
 
-      <category>Torhüter (ältere)</category>
-      <category_id>14331</category_id>
+      <category>U21</category>
+      <category_id>14240</category_id>
 
       <mapping_status>mapped</mapping_status>
 
@@ -56161,10 +56161,10 @@ Betreuung: Pascal Ammann </field>
       <url></url>
 
       <source_fields>
-      <field name="id_event">878886</field>
-      <field name="id_group">14331</field>
+      <field name="id_event">889015</field>
+      <field name="id_group">14240</field>
       <field name="notes"> </field>
-      <field name="agegroup">U14-U16 (Torhüter (ältere))</field>
+      <field name="agegroup">U18-U21 (U21)</field>
       <field name="type">Eistraining</field>
       <field name="event">Training</field>
       <field name="type_event">P</field>
@@ -56181,7 +56181,7 @@ Betreuung: Pascal Ammann </field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;878886&quot;,&quot;id_group&quot;:&quot;14331&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U14-U16 (Torhüter (ältere))&quot;,&quot;type&quot;:&quot;Eistraining&quot;,&quot;event&quot;:&quot;Training&quot;,&quot;type_event&quot;:&quot;P&quot;,&quot;place&quot;:&quot;Eishalle Sursee - Eisfeld&quot;,&quot;date&quot;:&quot;2027-01-04&quot;,&quot;weekday&quot;:&quot;Mo&quot;,&quot;start&quot;:&quot;2027-01-04 19:15:00&quot;,&quot;end&quot;:&quot;2027-01-04 20:15:00&quot;,&quot;time_start&quot;:&quot;19:15:00&quot;,&quot;time_end&quot;:&quot;20:15:00&quot;,&quot;type_type&quot;:&quot;P2&quot;,&quot;color&quot;:&quot;#1184ea&quot;,&quot;opponent&quot;:&quot;&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;889015&quot;,&quot;id_group&quot;:&quot;14240&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U18-U21 (U21)&quot;,&quot;type&quot;:&quot;Eistraining&quot;,&quot;event&quot;:&quot;Training&quot;,&quot;type_event&quot;:&quot;P&quot;,&quot;place&quot;:&quot;Eishalle Sursee - Eisfeld&quot;,&quot;date&quot;:&quot;2027-01-04&quot;,&quot;weekday&quot;:&quot;Mo&quot;,&quot;start&quot;:&quot;2027-01-04 19:15:00&quot;,&quot;end&quot;:&quot;2027-01-04 20:15:00&quot;,&quot;time_start&quot;:&quot;19:15:00&quot;,&quot;time_end&quot;:&quot;20:15:00&quot;,&quot;type_type&quot;:&quot;P2&quot;,&quot;color&quot;:&quot;#1184ea&quot;,&quot;opponent&quot;:&quot;&quot;}</raw_json>
       </raw>
     </event>
     <event>
@@ -56449,24 +56449,24 @@ Betreuung: Pascal Ammann </field>
       </raw>
     </event>
     <event>
-      <id>878894</id>
-      <uid>mih-88-5a0e2e9f05240a485669dd72@ehc-sursee.local</uid>
+      <id>889014</id>
+      <uid>mih-88-8727e62333e349fbd32d6582@ehc-sursee.local</uid>
 
       <type_event>P</type_event>
       <event>Training</event>
       <title>Training</title>
 
-      <agegroup>U18-U21</agegroup>
-      <agegroup_id>144</agegroup_id>
+      <agegroup>Aktiv</agegroup>
+      <agegroup_id>63</agegroup_id>
 
       <team></team>
       <team_id></team_id>
 
-      <practice_group>U18</practice_group>
-      <practice_group_id>14239</practice_group_id>
+      <practice_group>1. Mannschaft</practice_group>
+      <practice_group_id>15268</practice_group_id>
 
-      <category>U18</category>
-      <category_id>14239</category_id>
+      <category>1. Mannschaft</category>
+      <category_id>15268</category_id>
 
       <mapping_status>mapped</mapping_status>
 
@@ -56491,10 +56491,10 @@ Betreuung: Pascal Ammann </field>
       <url></url>
 
       <source_fields>
-      <field name="id_event">878894</field>
-      <field name="id_group">14239</field>
+      <field name="id_event">889014</field>
+      <field name="id_group">15268</field>
       <field name="notes"> </field>
-      <field name="agegroup">U18-U21 (U18)</field>
+      <field name="agegroup">Aktiv (1. Mannschaft)</field>
       <field name="type">Eistraining</field>
       <field name="event">Training</field>
       <field name="type_event">P</field>
@@ -56511,73 +56511,7 @@ Betreuung: Pascal Ammann </field>
       </source_fields>
 
       <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;878894&quot;,&quot;id_group&quot;:&quot;14239&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U18-U21 (U18)&quot;,&quot;type&quot;:&quot;Eistraining&quot;,&quot;event&quot;:&quot;Training&quot;,&quot;type_event&quot;:&quot;P&quot;,&quot;place&quot;:&quot;Eishalle Sursee - Eisfeld&quot;,&quot;date&quot;:&quot;2027-01-05&quot;,&quot;weekday&quot;:&quot;Tu&quot;,&quot;start&quot;:&quot;2027-01-05 19:00:00&quot;,&quot;end&quot;:&quot;2027-01-05 20:15:00&quot;,&quot;time_start&quot;:&quot;19:00:00&quot;,&quot;time_end&quot;:&quot;20:15:00&quot;,&quot;type_type&quot;:&quot;P2&quot;,&quot;color&quot;:&quot;#1184ea&quot;,&quot;opponent&quot;:&quot;&quot;}</raw_json>
-      </raw>
-    </event>
-    <event>
-      <id>878910</id>
-      <uid>mih-88-1935a3464cdabcd03c91cb79@ehc-sursee.local</uid>
-
-      <type_event>P</type_event>
-      <event>Training</event>
-      <title>Training</title>
-
-      <agegroup>U18-U21</agegroup>
-      <agegroup_id>144</agegroup_id>
-
-      <team></team>
-      <team_id></team_id>
-
-      <practice_group>U21</practice_group>
-      <practice_group_id>14240</practice_group_id>
-
-      <category>U21</category>
-      <category_id>14240</category_id>
-
-      <mapping_status>mapped</mapping_status>
-
-      <type>Eistraining</type>
-      <type_id>P2</type_id>
-
-      <opponent></opponent>
-
-      <date>2027-01-05</date>
-      <weekday>Tu</weekday>
-      <time_start>19:00</time_start>
-      <time_end>20:15</time_end>
-      <datetime_start>2027-01-05T19:00:00+02:00</datetime_start>
-      <datetime_end>2027-01-05T20:15:00+02:00</datetime_end>
-
-      <place>Eishalle Sursee - Eisfeld</place>
-      <location_id>2297</location_id>
-
-      <notes></notes>
-      <description></description>
-
-      <url></url>
-
-      <source_fields>
-      <field name="id_event">878910</field>
-      <field name="id_group">14240</field>
-      <field name="notes"> </field>
-      <field name="agegroup">U18-U21 (U21)</field>
-      <field name="type">Eistraining</field>
-      <field name="event">Training</field>
-      <field name="type_event">P</field>
-      <field name="place">Eishalle Sursee - Eisfeld</field>
-      <field name="date">2027-01-05</field>
-      <field name="weekday">Tu</field>
-      <field name="start">2027-01-05 19:00:00</field>
-      <field name="end">2027-01-05 20:15:00</field>
-      <field name="time_start">19:00:00</field>
-      <field name="time_end">20:15:00</field>
-      <field name="type_type">P2</field>
-      <field name="color">#1184ea</field>
-      <field name="opponent"></field>
-      </source_fields>
-
-      <raw>
-        <raw_json>{&quot;id_event&quot;:&quot;878910&quot;,&quot;id_group&quot;:&quot;14240&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;U18-U21 (U21)&quot;,&quot;type&quot;:&quot;Eistraining&quot;,&quot;event&quot;:&quot;Training&quot;,&quot;type_event&quot;:&quot;P&quot;,&quot;place&quot;:&quot;Eishalle Sursee - Eisfeld&quot;,&quot;date&quot;:&quot;2027-01-05&quot;,&quot;weekday&quot;:&quot;Tu&quot;,&quot;start&quot;:&quot;2027-01-05 19:00:00&quot;,&quot;end&quot;:&quot;2027-01-05 20:15:00&quot;,&quot;time_start&quot;:&quot;19:00:00&quot;,&quot;time_end&quot;:&quot;20:15:00&quot;,&quot;type_type&quot;:&quot;P2&quot;,&quot;color&quot;:&quot;#1184ea&quot;,&quot;opponent&quot;:&quot;&quot;}</raw_json>
+        <raw_json>{&quot;id_event&quot;:&quot;889014&quot;,&quot;id_group&quot;:&quot;15268&quot;,&quot;notes&quot;:&quot; &quot;,&quot;agegroup&quot;:&quot;Aktiv (1. Mannschaft)&quot;,&quot;type&quot;:&quot;Eistraining&quot;,&quot;event&quot;:&quot;Training&quot;,&quot;type_event&quot;:&quot;P&quot;,&quot;place&quot;:&quot;Eishalle Sursee - Eisfeld&quot;,&quot;date&quot;:&quot;2027-01-05&quot;,&quot;weekday&quot;:&quot;Tu&quot;,&quot;start&quot;:&quot;2027-01-05 19:00:00&quot;,&quot;end&quot;:&quot;2027-01-05 20:15:00&quot;,&quot;time_start&quot;:&quot;19:00:00&quot;,&quot;time_end&quot;:&quot;20:15:00&quot;,&quot;type_type&quot;:&quot;P2&quot;,&quot;color&quot;:&quot;#1184ea&quot;,&quot;opponent&quot;:&quot;&quot;}</raw_json>
       </raw>
     </event>
     <event>
